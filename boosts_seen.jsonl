@@ -232,3 +232,5 @@
 {"event": "NFL", "first_seen": "2026-11-29T17:05:11.709795+00:00", "id": "boost|ff03180fbc7f", "odds": 4.0, "text": "Cincinnati Bengals, Minnesota Vikings et Jacksonville Jaguars gagnent chacun par au moins 7 points d'écart (respectivement contre New Orleans Saints, Atlanta Falcons et Tennessee Titans)"}
 {"event": "San Antonio Spurs - Boston Celtics", "first_seen": "2026-11-29T17:05:11.709795+00:00", "id": "boost|82c7c798a1c1", "odds": 2.35, "text": "Victor Wembanyama termine meilleur marqueur du match et son équipe gagne"}
 {"event": "Cruz Azul - Leon", "first_seen": "2026-11-29T18:05:33.734559+00:00", "id": "boost|bebf90e14837", "odds": 2.7, "text": "Cruz Azul gagne par au moins 2 buts d'écart"}
+{"event": "Cleveland Browns - Las Vegas Raiders", "first_seen": "2026-11-29T19:06:22.993881+00:00", "id": "boost|4302a93a82af", "odds": 2.25, "text": "Quinshon Judkins marque au moins un touchdown et Cleveland Browns gagne"}
+{"event": "Memphis Grizzlies - Los Angeles Lakers", "first_seen": "2026-11-29T19:06:22.993881+00:00", "id": "boost|97211f4970c1", "odds": 4.0, "text": "Luka Doncic marque au moins 40 points et Los Angeles Lakers gagne"}
