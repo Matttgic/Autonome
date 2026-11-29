@@ -210,3 +210,10 @@
 {"event": "Arsenal vs Man. City", "first_seen": "2026-11-29T08:22:07.312975+00:00", "id": "boost|55588177a874", "odds": 3.4, "text": "CB - Arsenal gagne et les deux équipes marquent (2,95→3,40 / Mise max 25 €) Oui"}
 {"event": "Lyon vs Monaco", "first_seen": "2026-11-29T08:22:07.312975+00:00", "id": "boost|cd2a57342964", "odds": 2.65, "text": "CB - Lyon marque le 1er but et gagne le match (2,30→2,65 / Mise max 25€) Oui"}
 {"event": "AfriqueduSud vs France", "first_seen": "2026-11-29T09:24:22.380927+00:00", "id": "boost|a8bfe7d76a42", "odds": 2.6, "text": "CB - France gagne et marque 26 points ou + (2,30 -> 2,60 / Mise max 25€) Oui"}
+{"event": "Everton - Liverpool", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|9740f75e0327", "odds": 3.7, "text": "Alexander Isak marque au moins un but en 1ère mi-temps"}
+{"event": "Auxerre - Marseille", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|4db6b0f3fa91", "odds": 4.5, "text": "Marseille gagne et plus de 3,5 buts dans le match"}
+{"event": "Premier League", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|85361573868e", "odds": 3.0, "text": "Au moins un but marqué en première mi-temps lors de chacun des 4 matchs à 15h05"}
+{"event": "Fribourg - Leipzig", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|8cb79944dff1", "odds": 3.25, "text": "Les deux équipes marquent en première mi-temps"}
+{"event": "Deportivo La Corogne - FC Barcelone", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|ed8546e37821", "odds": 3.4, "text": "Raphinha marque 2 buts ou plus"}
+{"event": "Arsenal - Manchester City", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|cba503763983", "odds": 3.25, "text": "Arsenal gagne par au moins 2 buts d'écart"}
+{"event": "Borussia Dortmund - Bayer Leverkusen", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|04eb5cc7a1a3", "odds": 4.75, "text": "Borussia Dortmund gagne sans concéder de but"}
