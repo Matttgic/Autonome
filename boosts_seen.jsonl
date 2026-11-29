@@ -217,3 +217,4 @@
 {"event": "Deportivo La Corogne - FC Barcelone", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|ed8546e37821", "odds": 3.4, "text": "Raphinha marque 2 buts ou plus"}
 {"event": "Arsenal - Manchester City", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|cba503763983", "odds": 3.25, "text": "Arsenal gagne par au moins 2 buts d'écart"}
 {"event": "Borussia Dortmund - Bayer Leverkusen", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|04eb5cc7a1a3", "odds": 4.75, "text": "Borussia Dortmund gagne sans concéder de but"}
+{"event": "Come - Juventus", "first_seen": "2026-11-29T10:57:20.325017+00:00", "id": "boost|a8c8c99aea90", "odds": 3.75, "text": "Come gagne le match 1-0, 2-0 ou 3-0"}
