@@ -218,3 +218,7 @@
 {"event": "Arsenal - Manchester City", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|cba503763983", "odds": 3.25, "text": "Arsenal gagne par au moins 2 buts d'écart"}
 {"event": "Borussia Dortmund - Bayer Leverkusen", "first_seen": "2026-11-29T09:55:00.932676+00:00", "id": "boost|04eb5cc7a1a3", "odds": 4.75, "text": "Borussia Dortmund gagne sans concéder de but"}
 {"event": "Come - Juventus", "first_seen": "2026-11-29T10:57:20.325017+00:00", "id": "boost|a8c8c99aea90", "odds": 3.75, "text": "Come gagne le match 1-0, 2-0 ou 3-0"}
+{"event": "San Francisco 49ers - Seattle Seahawks", "first_seen": "2026-11-29T11:57:42.970048+00:00", "id": "boost|5dd6293f847d", "odds": 3.3, "text": "Au moins 6 Touchdowns réalisés au cours du match (prol. inclus)"}
+{"event": "Grand Prix du Qatar", "first_seen": "2026-11-29T11:57:42.970048+00:00", "id": "boost|7add0e033cb7", "odds": 2.4, "text": "Max Verstappen termine sur le podium"}
+{"event": "Afrique du Sud - France", "first_seen": "2026-11-29T11:57:42.970048+00:00", "id": "boost|61a943292c04", "odds": 3.0, "text": "Antoine Dupont marque au moins un essai"}
+{"event": "Lyon - Monaco", "first_seen": "2026-11-29T11:57:42.970048+00:00", "id": "boost|23a332ae7560", "odds": 3.1, "text": "Lyon marque dans les deux mi-temps"}
