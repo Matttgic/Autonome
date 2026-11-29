@@ -222,3 +222,4 @@
 {"event": "Grand Prix du Qatar", "first_seen": "2026-11-29T11:57:42.970048+00:00", "id": "boost|7add0e033cb7", "odds": 2.4, "text": "Max Verstappen termine sur le podium"}
 {"event": "Afrique du Sud - France", "first_seen": "2026-11-29T11:57:42.970048+00:00", "id": "boost|61a943292c04", "odds": 3.0, "text": "Antoine Dupont marque au moins un essai"}
 {"event": "Lyon - Monaco", "first_seen": "2026-11-29T11:57:42.970048+00:00", "id": "boost|23a332ae7560", "odds": 3.1, "text": "Lyon marque dans les deux mi-temps"}
+{"event": "AS Rome - Monza", "first_seen": "2026-11-29T12:58:22.245696+00:00", "id": "boost|a5fc92ce4dbd", "odds": 3.0, "text": "Donyell Malen marque 2 buts ou plus"}
