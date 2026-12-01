@@ -261,3 +261,4 @@
 {"event": "NHL", "first_seen": "2026-12-01T19:11:11.477401+00:00", "id": "boost|f694264ed632", "odds": 2.3, "text": "New Jersey Devils et Washington Capitals gagnent chacun leur match (respectivement contre San Jose Sharks et Vancouver Canucks) (hors prol. et TAB)"}
 {"event": "Edmonton Oilers - Buffalo Sabres", "first_seen": "2026-12-01T19:11:11.477401+00:00", "id": "boost|121d3c1caf1d", "odds": 3.15, "text": "L. Draisaitl buteur et Edmonton Oilers gagne (hors prol. et TAB)"}
 {"event": "Cleveland Cavaliers - Indiana Pacers", "first_seen": "2026-12-01T20:11:32.358160+00:00", "id": "boost|e681c50e0233", "odds": 2.35, "text": "Donovan Mitchell marque au moins 25 points et Cleveland Cavaliers gagne"}
+{"event": "Philadelphia 76ers - Memphis Grizzlies", "first_seen": "2026-12-01T22:14:59.154297+00:00", "id": "boost|b90bfa5d35ba", "odds": 2.5, "text": "LeBron James et Tyrese Maxey marquent au moins 20 points chacun"}
