@@ -256,3 +256,4 @@
 {"event": "Inter Milan - Genoa", "first_seen": "2026-12-01T10:57:26.713300+00:00", "id": "boost|65148111438e", "odds": 3.0, "text": "Inter Milan gagne et les deux équipes marquent (hors TAB)"}
 {"event": "Synerglace Ligue Magnus", "first_seen": "2026-12-01T10:57:26.713300+00:00", "id": "boost|f0b8a8b84b1a", "odds": 3.6, "text": "Rouen et Grenoble gagnent chacun par au moins 3 buts d'écart (respectivement contre Marseille et Gap)"}
 {"event": "Coventry - Ipswich Town", "first_seen": "2026-12-01T12:00:07.434774+00:00", "id": "boost|0da29c149cde", "odds": 3.5, "text": "Coventry ou Ipswich Town gagne et plus de 3,5 buts dans le match"}
+{"event": "MIA Heat vs ATL Hawks", "first_seen": "2026-12-01T14:33:43.649945+00:00", "id": "boost|0b19058ddcd3", "odds": 2.4, "text": "CB NBA - Giannis Antetokounmpo marque 25 pts ou + et son équipe gagne (2,10 -> 2,40 / Mise max 25 €) Oui"}
