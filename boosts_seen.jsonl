@@ -255,3 +255,4 @@
 {"event": "Bayern Munich - Hertha Berlin", "first_seen": "2026-12-01T10:57:26.713300+00:00", "id": "boost|99d5eb057869", "odds": 3.65, "text": "Bayern Munich gagne le match 1-0, 2-0 ou 3-0 (hors prol. et TAB)"}
 {"event": "Inter Milan - Genoa", "first_seen": "2026-12-01T10:57:26.713300+00:00", "id": "boost|65148111438e", "odds": 3.0, "text": "Inter Milan gagne et les deux équipes marquent (hors TAB)"}
 {"event": "Synerglace Ligue Magnus", "first_seen": "2026-12-01T10:57:26.713300+00:00", "id": "boost|f0b8a8b84b1a", "odds": 3.6, "text": "Rouen et Grenoble gagnent chacun par au moins 3 buts d'écart (respectivement contre Marseille et Gap)"}
+{"event": "Coventry - Ipswich Town", "first_seen": "2026-12-01T12:00:07.434774+00:00", "id": "boost|0da29c149cde", "odds": 3.5, "text": "Coventry ou Ipswich Town gagne et plus de 3,5 buts dans le match"}
