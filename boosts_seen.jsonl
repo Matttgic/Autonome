@@ -276,3 +276,5 @@
 {"event": "Liiga", "first_seen": "2026-12-02T09:54:44.745636+00:00", "id": "boost|4f159b98db74", "odds": 8.0, "text": "Plus de 4,5 buts dans chacun des 7 matchs à 17h30"}
 {"event": "Brentford - Arsenal", "first_seen": "2026-12-02T11:56:08.336561+00:00", "id": "boost|a8f5e262eeca", "odds": 4.5, "text": "Kai Havertz marque au moins un but en 1ère mi-temps"}
 {"event": "Eintracht Francfort - Borussia Dortmund", "first_seen": "2026-12-02T11:56:08.336561+00:00", "id": "boost|b48cbde151a5", "odds": 3.1, "text": "Les deux équipes marquent en première mi-temps"}
+{"event": "Newcastle - Manchester United", "first_seen": "2026-12-02T12:56:33.220511+00:00", "id": "boost|e4ad734e01af", "odds": 3.65, "text": "Newcastle ou Manchester United marque sur penalty"}
+{"event": "FC Barcelone - Atletico Madrid", "first_seen": "2026-12-02T12:56:33.220511+00:00", "id": "boost|4f38351d2c4c", "odds": 2.85, "text": "FC Barcelone gagne les deux mi-temps"}
