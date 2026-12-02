@@ -274,3 +274,5 @@
 {"event": "Premier League", "first_seen": "2026-12-02T09:54:44.745636+00:00", "id": "boost|1c000760fc93", "odds": 4.5, "text": "Chelsea et Liverpool gagnent chacun par au moins 2 buts d'écart (respectivement contre Crystal Palace et Sunderland)"}
 {"event": "Avangard Omsk - Spartak Moscou", "first_seen": "2026-12-02T09:54:44.745636+00:00", "id": "boost|8adc0991cc23", "odds": 3.85, "text": "Omsk gagne par au moins 3 buts d'écart"}
 {"event": "Liiga", "first_seen": "2026-12-02T09:54:44.745636+00:00", "id": "boost|4f159b98db74", "odds": 8.0, "text": "Plus de 4,5 buts dans chacun des 7 matchs à 17h30"}
+{"event": "Brentford - Arsenal", "first_seen": "2026-12-02T11:56:08.336561+00:00", "id": "boost|a8f5e262eeca", "odds": 4.5, "text": "Kai Havertz marque au moins un but en 1ère mi-temps"}
+{"event": "Eintracht Francfort - Borussia Dortmund", "first_seen": "2026-12-02T11:56:08.336561+00:00", "id": "boost|b48cbde151a5", "odds": 3.1, "text": "Les deux équipes marquent en première mi-temps"}
