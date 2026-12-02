@@ -280,3 +280,6 @@
 {"event": "FC Barcelone - Atletico Madrid", "first_seen": "2026-12-02T12:56:33.220511+00:00", "id": "boost|4f38351d2c4c", "odds": 2.85, "text": "FC Barcelone gagne les deux mi-temps"}
 {"event": "PHI 76ers vs DEN Nuggets", "first_seen": "2026-12-02T14:27:45.826367+00:00", "id": "boost|9d12e837b5ff", "odds": 2.8, "text": "CB NBA - Tyrese Maxey et Nikola Jokic marquent chacun 25pts ou + (2,45 -> 2,80 / Mise max 25€) Oui"}
 {"event": "Montreal Canadiens - Tampa Bay Lightning", "first_seen": "2026-12-02T19:02:33.827587+00:00", "id": "boost|b29c73cb2ef9", "odds": 4.75, "text": "Dylan Larkin buteur et Montreal Canadiens gagne (hors prol. et TAB)"}
+{"event": "NBA", "first_seen": "2026-12-02T21:06:00.147903+00:00", "id": "boost|f32b7407efc7", "odds": 2.4, "text": "Denver Nuggets, Boston Celtics et Los Angeles Lakers gagnent chacun par au moins 3 points d'écart (respectivement contre Philadelphia 76ers, Charlotte Hornets et New Orleans Pelicans)"}
+{"event": "Serie A - Brésil", "first_seen": "2026-12-02T21:06:00.147903+00:00", "id": "boost|f9755cbb9ea8", "odds": 4.0, "text": "Chaque équipe à domicile marque au moins un but (10 matchs à 1h30)"}
+{"event": "Utah Mammoth - Winnipeg Jets", "first_seen": "2026-12-02T21:06:00.147903+00:00", "id": "boost|a21c72396f95", "odds": 2.6, "text": "Utah Mammoth gagne le 1er tiers-temps"}
