@@ -283,3 +283,5 @@
 {"event": "NBA", "first_seen": "2026-12-02T21:06:00.147903+00:00", "id": "boost|f32b7407efc7", "odds": 2.4, "text": "Denver Nuggets, Boston Celtics et Los Angeles Lakers gagnent chacun par au moins 3 points d'écart (respectivement contre Philadelphia 76ers, Charlotte Hornets et New Orleans Pelicans)"}
 {"event": "Serie A - Brésil", "first_seen": "2026-12-02T21:06:00.147903+00:00", "id": "boost|f9755cbb9ea8", "odds": 4.0, "text": "Chaque équipe à domicile marque au moins un but (10 matchs à 1h30)"}
 {"event": "Utah Mammoth - Winnipeg Jets", "first_seen": "2026-12-02T21:06:00.147903+00:00", "id": "boost|a21c72396f95", "odds": 2.6, "text": "Utah Mammoth gagne le 1er tiers-temps"}
+{"event": "Dallas Mavericks - Orlando Magic", "first_seen": "2026-12-02T22:07:05.825810+00:00", "id": "boost|546604799ff6", "odds": 2.8, "text": "Cooper Flagg marque au moins 25 points et Dallas Mavericks gagne"}
+{"event": "Flamengo - Chapecoense", "first_seen": "2026-12-02T22:07:05.825810+00:00", "id": "boost|c7a7f9d66ebf", "odds": 2.9, "text": "Flamengo marque au moins 5 buts"}
