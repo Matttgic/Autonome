@@ -322,3 +322,7 @@
 {"event": "FC Barcelone vs Celta Vigo", "first_seen": "2026-12-05T08:22:45.551969+00:00", "id": "boost|8fc902cb219b", "odds": 2.85, "text": "CB - Raphinha marque 2 buts ou + (remboursé si non titulaire) (2,40 -> 2,85 / Mise max 25 €) Oui"}
 {"event": "Top 14", "first_seen": "2026-12-05T08:52:47.074355+00:00", "id": "boost|b1b5bdb15000", "odds": 3.5, "text": "USA Perpignan, Castres et RC Vannes gagnent chacun leur match (respectivement contre ASM Clermont, Lyon OU et Bayonne)"}
 {"event": "Manchester United - Coventry", "first_seen": "2026-12-05T08:52:47.074355+00:00", "id": "boost|ab38b9d7208e", "odds": 2.75, "text": "Manchester United gagne et les deux équipes marquent"}
+{"event": "Ligue 1 McDonald's®", "first_seen": "2026-12-05T09:53:42.893688+00:00", "id": "boost|a61931a287cb", "odds": 5.0, "text": "Chaque équipe à domicile gagne (4 matchs à 20h45)"}
+{"event": "Le Mans - Roanne", "first_seen": "2026-12-05T09:53:42.893688+00:00", "id": "boost|41bf1cb647be", "odds": 2.3, "text": "Le Mans gagne par au moins 10 points d'écart"}
+{"event": "Frosinone - Inter Milan", "first_seen": "2026-12-05T09:53:42.893688+00:00", "id": "boost|15b07f2f7a80", "odds": 3.0, "text": "Inter Milan gagne les deux mi-temps"}
+{"event": "Liiga", "first_seen": "2026-12-05T09:53:42.893688+00:00", "id": "boost|b08504396c58", "odds": 4.75, "text": "Plus de 4,5 buts dans chacun des 5 matchs à 16h"}
