@@ -320,3 +320,5 @@
 {"event": "Chelsea - Liverpool", "first_seen": "2026-12-05T07:52:02.792203+00:00", "id": "boost|6b43a013926e", "odds": 2.8, "text": "Liverpool gagne ou fait match nul et plus de 3,5 buts dans le match"}
 {"event": "Chelsea vs Liverpool", "first_seen": "2026-12-05T08:22:45.551969+00:00", "id": "boost|9068b84cb561", "odds": 3.3, "text": "CB - Florian Wirtz décisif et son équipe gagne (remboursé si non titulaire) (2,85 -> 3,30 / Mise max 25 €) Oui"}
 {"event": "FC Barcelone vs Celta Vigo", "first_seen": "2026-12-05T08:22:45.551969+00:00", "id": "boost|8fc902cb219b", "odds": 2.85, "text": "CB - Raphinha marque 2 buts ou + (remboursé si non titulaire) (2,40 -> 2,85 / Mise max 25 €) Oui"}
+{"event": "Top 14", "first_seen": "2026-12-05T08:52:47.074355+00:00", "id": "boost|b1b5bdb15000", "odds": 3.5, "text": "USA Perpignan, Castres et RC Vannes gagnent chacun leur match (respectivement contre ASM Clermont, Lyon OU et Bayonne)"}
+{"event": "Manchester United - Coventry", "first_seen": "2026-12-05T08:52:47.074355+00:00", "id": "boost|ab38b9d7208e", "odds": 2.75, "text": "Manchester United gagne et les deux équipes marquent"}
