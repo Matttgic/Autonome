@@ -350,3 +350,4 @@
 {"event": "Toulon vs Bordeaux", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|345947f286c4", "odds": 2.6, "text": "CB - Toulon gagne et Gael Drean marque un essai ou + (2,25 -> 2,60 / Mise max 25€) Oui"}
 {"event": "Premier League", "first_seen": "2026-12-06T08:54:04.421632+00:00", "id": "boost|4b06ede1cc46", "odds": 2.85, "text": "Newcastle et Everton marquent chacun le 1er but (respectivement contre Sunderland et Fulham)"}
 {"event": "Marseille vs Nice", "first_seen": "2026-12-06T08:54:04.421632+00:00", "id": "boost|4da1a5f82d8e", "odds": 3.4, "text": "CB - Amine Gouiri buteur et son équipe gagne (remboursé si non titulaire) (2,95 -> 3,40 / Mise max 25 €) Oui"}
+{"event": "Lazio Rome - Atalanta", "first_seen": "2026-12-06T09:54:39.797358+00:00", "id": "boost|63d235f6876f", "odds": 4.75, "text": "Gustav Isaksen marque au moins un but en 1ère mi-temps"}
