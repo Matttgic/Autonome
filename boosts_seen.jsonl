@@ -368,3 +368,4 @@
 {"event": "NBA", "first_seen": "2026-12-06T20:38:50.786980+00:00", "id": "boost|42219ccaf9f9", "odds": 5.0, "text": "New York Knicks, Cleveland Cavaliers et Oklahoma City Thunder gagnent chacun par au moins 3 points d'écart (respectivement contre Washington Wizards, Orlando Magic et Los Angeles Lakers)"}
 {"event": "Denver Nuggets - Sacramento Kings", "first_seen": "2026-12-06T20:38:50.786980+00:00", "id": "boost|5374a78ccf4c", "odds": 3.5, "text": "Nikola Jokic marque au moins 30 points"}
 {"event": "Chicago Blackhawks - Edmonton Oilers", "first_seen": "2026-12-06T20:38:50.786980+00:00", "id": "boost|c4a8ecd66436", "odds": 3.0, "text": "Edmonton Oilers gagne par au moins 3 buts d'écart"}
+{"event": "Guadalajara - Monterrey", "first_seen": "2026-12-06T22:39:40.147991+00:00", "id": "boost|5e963c1ba5eb", "odds": 3.1, "text": "Plus de 3,5 buts lors du match"}
