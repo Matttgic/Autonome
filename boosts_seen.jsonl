@@ -355,3 +355,6 @@
 {"event": "Tottenham - Arsenal", "first_seen": "2026-12-06T11:25:37.110596+00:00", "id": "boost|a70ca78d4c30", "odds": 4.5, "text": "Viktor Gyokeres marque au moins un but en 1ère mi-temps"}
 {"event": "Rennes - Brest", "first_seen": "2026-12-06T11:25:37.110596+00:00", "id": "boost|cbf9932dc9e2", "odds": 4.5, "text": "Rennes gagne le match 1-0, 2-0 ou 3-0"}
 {"event": "Serie A", "first_seen": "2026-12-06T11:25:37.110596+00:00", "id": "boost|5ba8da89dfb5", "odds": 3.75, "text": "Juventus et Milan AC gagnent chacun par au moins 2 buts d'écart (respectivement contre Udinese et Parme)"}
+{"event": "Marseille - Nice", "first_seen": "2026-12-06T13:30:44.115873+00:00", "id": "boost|174833e576bc", "odds": 4.5, "text": "Igor Paixao buteur et Marseille gagne"}
+{"event": "Atletico Madrid - Betis Séville", "first_seen": "2026-12-06T13:30:44.115873+00:00", "id": "boost|285d31221fcc", "odds": 2.25, "text": "Atletico Madrid n'encaisse pas de but"}
+{"event": "Pittsburgh Penguins - San Jose Sharks", "first_seen": "2026-12-06T13:30:44.115873+00:00", "id": "boost|ca10afc48e31", "odds": 4.5, "text": "Macklin Celebrini buteur et San Jose Sharks gagne (hors prol. et TAB)"}
