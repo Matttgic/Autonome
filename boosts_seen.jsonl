@@ -348,3 +348,5 @@
 {"event": "Tottenham vs Arsenal", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|ad67decbaf4e", "odds": 3.0, "text": "CB - Arsenal mène à la mi-temps et gagne le match (2,65 -> 3,00 / Mise max 25 €) Oui"}
 {"event": "Marseille vs Nice", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|e230a32a193d", "odds": 3.6, "text": "CB - Amine Gouiri buteur et son équipe gagne (remboursé si non titulaire) (3,15 -> 3,60 / Mise max 25 €) Oui"}
 {"event": "Toulon vs Bordeaux", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|345947f286c4", "odds": 2.6, "text": "CB - Toulon gagne et Gael Drean marque un essai ou + (2,25 -> 2,60 / Mise max 25€) Oui"}
+{"event": "Premier League", "first_seen": "2026-12-06T08:54:04.421632+00:00", "id": "boost|4b06ede1cc46", "odds": 2.85, "text": "Newcastle et Everton marquent chacun le 1er but (respectivement contre Sunderland et Fulham)"}
+{"event": "Marseille vs Nice", "first_seen": "2026-12-06T08:54:04.421632+00:00", "id": "boost|4da1a5f82d8e", "odds": 3.4, "text": "CB - Amine Gouiri buteur et son équipe gagne (remboursé si non titulaire) (2,95 -> 3,40 / Mise max 25 €) Oui"}
