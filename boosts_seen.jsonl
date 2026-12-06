@@ -365,3 +365,6 @@
 {"event": "OKC Thunder vs LA Lakers", "first_seen": "2026-12-06T16:02:10.008323+00:00", "id": "boost|4cd313710008", "odds": 2.5, "text": "CB NBA - Luka Doncic et Shai Gilgeous-Alexander marquent chacun 30pts ou + (2,20 -> 2,50 / Mise max 25€) Oui"}
 {"event": "Houston Rockets - Phoenix Suns", "first_seen": "2026-12-06T16:32:35.959852+00:00", "id": "boost|de131f3553fb", "odds": 3.1, "text": "Kevin Durant marque au moins 25 points et Houston Rockets gagne"}
 {"event": "St. Louis Blues - Nashville Predators", "first_seen": "2026-12-06T19:36:18.534684+00:00", "id": "boost|11c09ba96da8", "odds": 2.5, "text": "St. Louis Blues gagne le 1er tiers-temps"}
+{"event": "NBA", "first_seen": "2026-12-06T20:38:50.786980+00:00", "id": "boost|42219ccaf9f9", "odds": 5.0, "text": "New York Knicks, Cleveland Cavaliers et Oklahoma City Thunder gagnent chacun par au moins 3 points d'écart (respectivement contre Washington Wizards, Orlando Magic et Los Angeles Lakers)"}
+{"event": "Denver Nuggets - Sacramento Kings", "first_seen": "2026-12-06T20:38:50.786980+00:00", "id": "boost|5374a78ccf4c", "odds": 3.5, "text": "Nikola Jokic marque au moins 30 points"}
+{"event": "Chicago Blackhawks - Edmonton Oilers", "first_seen": "2026-12-06T20:38:50.786980+00:00", "id": "boost|c4a8ecd66436", "odds": 3.0, "text": "Edmonton Oilers gagne par au moins 3 buts d'écart"}
