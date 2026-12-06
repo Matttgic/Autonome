@@ -339,3 +339,6 @@
 {"event": "NHL", "first_seen": "2026-12-05T17:35:22.327807+00:00", "id": "boost|188a5557ecf3", "odds": 5.0, "text": "Los Angeles Kings et Dallas Stars gagnent chacun par au moins 2 buts d'écart (respectivement contre Utah Mammoth et Vancouver Canucks)"}
 {"event": "J-League", "first_seen": "2026-12-05T17:35:22.327807+00:00", "id": "boost|00171f486f41", "odds": 3.7, "text": "Chaque équipe marque lors des matchs suivants : Kashiwa Reysol - Avispa Fukuoka et Machida Zelvia - Fagiano Okayama"}
 {"event": "FC Barcelone vs Celta Vigo", "first_seen": "2026-12-05T19:36:25.249896+00:00", "id": "boost|a3f07a37f21f", "odds": 3.8, "text": "CB - Le trio G.Jesus+K.Adeyemi+A.Gordon marque plus de 2,5 buts (remboursé si non titulaire(s) (3,20 -> 3,80 / Mise max 25 €) Oui"}
+{"event": "Athletic Bilbao - Real Madrid", "first_seen": "2026-12-06T07:53:32.399067+00:00", "id": "boost|db4b33050265", "odds": 3.5, "text": "Les deux équipes marquent en première mi-temps"}
+{"event": "Schalke 04 - Borussia Dortmund", "first_seen": "2026-12-06T07:53:32.399067+00:00", "id": "boost|966404008d4c", "odds": 2.5, "text": "Plus de 3,5 buts lors du match"}
+{"event": "Troyes - Lyon", "first_seen": "2026-12-06T07:53:32.399067+00:00", "id": "boost|b46b94ea44d5", "odds": 3.0, "text": "Lyon marque dans les deux mi-temps"}
