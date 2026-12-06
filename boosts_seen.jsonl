@@ -342,3 +342,9 @@
 {"event": "Athletic Bilbao - Real Madrid", "first_seen": "2026-12-06T07:53:32.399067+00:00", "id": "boost|db4b33050265", "odds": 3.5, "text": "Les deux équipes marquent en première mi-temps"}
 {"event": "Schalke 04 - Borussia Dortmund", "first_seen": "2026-12-06T07:53:32.399067+00:00", "id": "boost|966404008d4c", "odds": 2.5, "text": "Plus de 3,5 buts lors du match"}
 {"event": "Troyes - Lyon", "first_seen": "2026-12-06T07:53:32.399067+00:00", "id": "boost|b46b94ea44d5", "odds": 3.0, "text": "Lyon marque dans les deux mi-temps"}
+{"event": "Troyes vs Lyon", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|2c4ea57af1bb", "odds": 4.0, "text": "CB - Lyon gagne et les deux équipes marquent (3,50 -> 4,00 / Mise max 25 €) Oui"}
+{"event": "Ath. Bilbao vs Real Madrid", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|b8bf85b9e25d", "odds": 2.9, "text": "CB - Le duo K.Mbappé+A.Guler marque plus de 1,5 buts (remboursé si non titulaire(s) (2,50 -> 2,90 / Mise max 25 €) Oui"}
+{"event": "Rennes vs Brest", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|a8f422375631", "odds": 2.3, "text": "CB - Esteban Lepaul ou Ludovic Ajorque buteur et les deux équipes marquent (remboursé si non titulaire) (2,00 -> 2,30 / Mise max 25 €) Oui"}
+{"event": "Tottenham vs Arsenal", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|ad67decbaf4e", "odds": 3.0, "text": "CB - Arsenal mène à la mi-temps et gagne le match (2,65 -> 3,00 / Mise max 25 €) Oui"}
+{"event": "Marseille vs Nice", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|e230a32a193d", "odds": 3.6, "text": "CB - Amine Gouiri buteur et son équipe gagne (remboursé si non titulaire) (3,15 -> 3,60 / Mise max 25 €) Oui"}
+{"event": "Toulon vs Bordeaux", "first_seen": "2026-12-06T08:23:32.824333+00:00", "id": "boost|345947f286c4", "odds": 2.6, "text": "CB - Toulon gagne et Gael Drean marque un essai ou + (2,25 -> 2,60 / Mise max 25€) Oui"}
