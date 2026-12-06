@@ -358,3 +358,4 @@
 {"event": "Marseille - Nice", "first_seen": "2026-12-06T13:30:44.115873+00:00", "id": "boost|174833e576bc", "odds": 4.5, "text": "Igor Paixao buteur et Marseille gagne"}
 {"event": "Atletico Madrid - Betis Séville", "first_seen": "2026-12-06T13:30:44.115873+00:00", "id": "boost|285d31221fcc", "odds": 2.25, "text": "Atletico Madrid n'encaisse pas de but"}
 {"event": "Pittsburgh Penguins - San Jose Sharks", "first_seen": "2026-12-06T13:30:44.115873+00:00", "id": "boost|ca10afc48e31", "odds": 4.5, "text": "Macklin Celebrini buteur et San Jose Sharks gagne (hors prol. et TAB)"}
+{"event": "Chicago Bears - Jacksonville Jaguars", "first_seen": "2026-12-06T14:31:10.968966+00:00", "id": "boost|bee3e53cc2cd", "odds": 2.9, "text": "Au moins 6 Touchdowns réalisés au cours du match (prol. inclus)"}
