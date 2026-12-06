@@ -352,3 +352,6 @@
 {"event": "Marseille vs Nice", "first_seen": "2026-12-06T08:54:04.421632+00:00", "id": "boost|4da1a5f82d8e", "odds": 3.4, "text": "CB - Amine Gouiri buteur et son équipe gagne (remboursé si non titulaire) (2,95 -> 3,40 / Mise max 25 €) Oui"}
 {"event": "Lazio Rome - Atalanta", "first_seen": "2026-12-06T09:54:39.797358+00:00", "id": "boost|63d235f6876f", "odds": 4.75, "text": "Gustav Isaksen marque au moins un but en 1ère mi-temps"}
 {"event": "Grand Prix d'Abou Dabi", "first_seen": "2026-12-06T10:55:02.674359+00:00", "id": "boost|969dad942d37", "odds": 4.0, "text": "Isack Hadjar remporte la course"}
+{"event": "Tottenham - Arsenal", "first_seen": "2026-12-06T11:25:37.110596+00:00", "id": "boost|a70ca78d4c30", "odds": 4.5, "text": "Viktor Gyokeres marque au moins un but en 1ère mi-temps"}
+{"event": "Rennes - Brest", "first_seen": "2026-12-06T11:25:37.110596+00:00", "id": "boost|cbf9932dc9e2", "odds": 4.5, "text": "Rennes gagne le match 1-0, 2-0 ou 3-0"}
+{"event": "Serie A", "first_seen": "2026-12-06T11:25:37.110596+00:00", "id": "boost|5ba8da89dfb5", "odds": 3.75, "text": "Juventus et Milan AC gagnent chacun par au moins 2 buts d'écart (respectivement contre Udinese et Parme)"}
