@@ -370,3 +370,6 @@
 {"event": "Chicago Blackhawks - Edmonton Oilers", "first_seen": "2026-12-06T20:38:50.786980+00:00", "id": "boost|c4a8ecd66436", "odds": 3.0, "text": "Edmonton Oilers gagne par au moins 3 buts d'écart"}
 {"event": "Guadalajara - Monterrey", "first_seen": "2026-12-06T22:39:40.147991+00:00", "id": "boost|5e963c1ba5eb", "odds": 3.1, "text": "Plus de 3,5 buts lors du match"}
 {"event": "FC Séville vs Malaga", "first_seen": "2026-12-07T07:48:42.392939+00:00", "id": "boost|1f4aae517bab", "odds": 2.35, "text": "CB - FC Seville gagne sans prendre de but (2,05 -> 2,35 / Mise max 25€) Oui"}
+{"event": "Araz - Qarabag Agdam", "first_seen": "2026-12-07T08:51:14.906593+00:00", "id": "boost|a47367827c44", "odds": 2.9, "text": "Qarabag Agdam gagne les deux mi-temps"}
+{"event": "Ukraine Premier League", "first_seen": "2026-12-07T08:51:14.906593+00:00", "id": "boost|9ff3e6455298", "odds": 3.5, "text": "Plus de 2,5 buts lors de chacun des matchs suivants : Veres Rivne - FC Levy Bereg Kiev et Zorya Louhansk - Kudrivka"}
+{"event": "France (F) - Îles Féroé (F)", "first_seen": "2026-12-07T08:51:14.906593+00:00", "id": "boost|dfedf19b0f5a", "odds": 2.0, "text": "France (F) gagne par au moins 13 buts d'écart"}
