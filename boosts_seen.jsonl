@@ -373,3 +373,8 @@
 {"event": "Araz - Qarabag Agdam", "first_seen": "2026-12-07T08:51:14.906593+00:00", "id": "boost|a47367827c44", "odds": 2.9, "text": "Qarabag Agdam gagne les deux mi-temps"}
 {"event": "Ukraine Premier League", "first_seen": "2026-12-07T08:51:14.906593+00:00", "id": "boost|9ff3e6455298", "odds": 3.5, "text": "Plus de 2,5 buts lors de chacun des matchs suivants : Veres Rivne - FC Levy Bereg Kiev et Zorya Louhansk - Kudrivka"}
 {"event": "France (F) - Îles Féroé (F)", "first_seen": "2026-12-07T08:51:14.906593+00:00", "id": "boost|dfedf19b0f5a", "odds": 2.0, "text": "France (F) gagne par au moins 13 buts d'écart"}
+{"event": "Rodez - Reims", "first_seen": "2026-12-07T09:51:48.851302+00:00", "id": "boost|3b706c1a1590", "odds": 3.25, "text": "Reims gagne et plus de 2,5 buts dans le match"}
+{"event": "FC Séville - Malaga", "first_seen": "2026-12-07T09:51:48.851302+00:00", "id": "boost|604ab109bd7e", "odds": 2.75, "text": "FC Séville gagne le match 1-0, 2-0 ou 3-0"}
+{"event": "Venise - Sassuolo", "first_seen": "2026-12-07T09:51:48.851302+00:00", "id": "boost|5963078b7e3a", "odds": 2.6, "text": "Venise gagne la première mi-temps"}
+{"event": "Fiorentina - Cagliari", "first_seen": "2026-12-07T09:51:48.851302+00:00", "id": "boost|658c239dfd62", "odds": 2.85, "text": "M. Pellegrino buteur et Fiorentina gagne"}
+{"event": "New York Islanders - Colorado Avalanche", "first_seen": "2026-12-07T09:51:48.851302+00:00", "id": "boost|fd1a37267549", "odds": 2.6, "text": "M. Necas + A. Lehkonen + B. Horvat marquent 2 buts ou plus (avec Garantie Golden Goal)"}
