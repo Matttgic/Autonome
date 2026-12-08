@@ -400,3 +400,4 @@
 {"event": "DEL", "first_seen": "2026-12-08T09:24:58.801082+00:00", "id": "boost|5d06a0883657", "odds": 2.5, "text": "Plus de 4,5 buts dans chacun des 4 matchs du jour (prol. et TAB inclus)"}
 {"event": "Championship", "first_seen": "2026-12-08T09:24:58.801082+00:00", "id": "boost|656d118a1ee2", "odds": 5.0, "text": "West Bromwich et Birmingham gagnent chacun par au moins 2 buts d'écart (respectivement contre Cardiff et Watford)"}
 {"event": "Sampdoria Gênes - Modène", "first_seen": "2026-12-08T09:24:58.801082+00:00", "id": "boost|2bce712af341", "odds": 2.8, "text": "Plus de 1,5 buts lors de la première mi-temps du match"}
+{"event": "MEM Grizzlies vs SA Spurs", "first_seen": "2026-12-08T13:31:36.941594+00:00", "id": "boost|3605b512088d", "odds": 2.5, "text": "CB NBA - Ty Jerome ou Dylan Harper marque 25pts ou + (2,20 -> 2,50 / Mise max 25€) Oui"}
