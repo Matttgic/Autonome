@@ -404,3 +404,4 @@
 {"event": "Memphis Grizzlies - San Antonio Spurs", "first_seen": "2026-12-08T16:03:04.983991+00:00", "id": "boost|5394cb9bc3eb", "odds": 5.0, "text": "Victor Wembanyama marque au moins 30 points et prend au moins 15 rebonds"}
 {"event": "Atlanta Hawks - Boston Celtics", "first_seen": "2026-12-08T16:03:04.983991+00:00", "id": "boost|c07fb3cb08c1", "odds": 3.3, "text": "Jayson Tatum marque au moins 20 points, prend au moins 10 rebonds et distribue au moins 5 passes décisives"}
 {"event": "NBA", "first_seen": "2026-12-08T16:03:04.983991+00:00", "id": "boost|0e111aefcc3c", "odds": 2.65, "text": "Boston Celtics et San Antonio Spurs gagnent chacun par au moins 5 points d'écart (respectivement contre Atlanta Hawks et Memphis Grizzlies)"}
+{"event": "Ligue des Champions", "first_seen": "2026-12-08T17:04:08.250100+00:00", "id": "boost|5fff4200c3e7", "odds": 8.0, "text": "Michael Olise et Raphinha marquent chacun au moins un but en 1ère mi-temps"}
