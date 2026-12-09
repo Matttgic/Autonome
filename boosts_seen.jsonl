@@ -410,3 +410,7 @@
 {"event": "Lens vs Bodø/Glimt", "first_seen": "2026-12-09T09:00:08.479721+00:00", "id": "boost|1b94d3a06b02", "odds": 3.55, "text": "CB : Lens gagne et les 2 équipes marquent ? (3,10→3,55 / Mise max 25€) Oui"}
 {"event": "Stuttgart vs Lille", "first_seen": "2026-12-09T09:00:08.479721+00:00", "id": "boost|98057957a2a4", "odds": 3.15, "text": "CB : Lille ne perd pas et au moins 3 buts marqués dans le match ? (2,75→3,15 / Mise max 25€) Oui"}
 {"event": "Dortmund vs Inter Milan", "first_seen": "2026-12-09T09:00:08.479721+00:00", "id": "boost|cf10f110d7d2", "odds": 2.55, "text": "CB : Au moins 2 joueurs marquent dans le trio La.Martinez/S.Guirassy/M.Thuram ? (2,20→2,55 / Mise max 25€) (Remboursé si non titulaire(s)) Oui"}
+{"event": "Liiga", "first_seen": "2026-12-09T11:01:59.322374+00:00", "id": "boost|e2379ab8d752", "odds": 4.5, "text": "Chaque équipe à domicile marque au moins 2 buts lors des 6 matchs du jour (hors prol. et TAB)"}
+{"event": "Betis Séville - Come", "first_seen": "2026-12-09T11:01:59.322374+00:00", "id": "boost|dd212e30af2d", "odds": 2.9, "text": "Betis Séville marque dans les deux mi-temps"}
+{"event": "Ligue des Champions", "first_seen": "2026-12-09T11:01:59.322374+00:00", "id": "boost|f02c2b8e7a48", "odds": 3.0, "text": "Lens et Lille gagnent ou font match nul (respectivement contre Bodø/Glimt et Stuttgart)"}
+{"event": "Moïse Kouamé - Pierluigi Basile", "first_seen": "2026-12-09T11:01:59.322374+00:00", "id": "boost|f18b46599b61", "odds": 3.5, "text": "Moïse Kouamé gagne 3-1"}
