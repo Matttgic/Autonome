@@ -419,3 +419,4 @@
 {"event": "Liverpool - FC Porto", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|e4ef96f0e843", "odds": 3.35, "text": "Liverpool gagne le match 1-0, 2-0 ou 3-0"}
 {"event": "Borussia Dortmund - Inter Milan", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|bd95860006cb", "odds": 2.7, "text": "Inter Milan marque dans les deux mi-temps"}
 {"event": "PSV Eindhoven - Atletico Madrid", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|2244b95b8dd4", "odds": 3.5, "text": "Atletico Madrid n'encaisse pas de but"}
+{"event": "DEL", "first_seen": "2026-12-09T14:06:10.594023+00:00", "id": "boost|d9b754c1afed", "odds": 2.6, "text": "Augsburger Panther et Eisbaren Berlin gagnent chacun leur match (respectivement contre Francfort Lions et Iserlohn Roosters) (hors prol. et TAB)"}
