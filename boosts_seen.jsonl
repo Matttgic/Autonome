@@ -414,3 +414,8 @@
 {"event": "Betis Séville - Come", "first_seen": "2026-12-09T11:01:59.322374+00:00", "id": "boost|dd212e30af2d", "odds": 2.9, "text": "Betis Séville marque dans les deux mi-temps"}
 {"event": "Ligue des Champions", "first_seen": "2026-12-09T11:01:59.322374+00:00", "id": "boost|f02c2b8e7a48", "odds": 3.0, "text": "Lens et Lille gagnent ou font match nul (respectivement contre Bodø/Glimt et Stuttgart)"}
 {"event": "Moïse Kouamé - Pierluigi Basile", "first_seen": "2026-12-09T11:01:59.322374+00:00", "id": "boost|f18b46599b61", "odds": 3.5, "text": "Moïse Kouamé gagne 3-1"}
+{"event": "Rei Sakamoto - Jan Kumstat", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|a51c7d6dd93d", "odds": 3.5, "text": "Rei Sakamoto gagne 3-0"}
+{"event": "Arsenal - Real Madrid", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|537ce8714e25", "odds": 3.75, "text": "Kylian Mbappé marque au moins un but en 1ère mi-temps"}
+{"event": "Liverpool - FC Porto", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|e4ef96f0e843", "odds": 3.35, "text": "Liverpool gagne le match 1-0, 2-0 ou 3-0"}
+{"event": "Borussia Dortmund - Inter Milan", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|bd95860006cb", "odds": 2.7, "text": "Inter Milan marque dans les deux mi-temps"}
+{"event": "PSV Eindhoven - Atletico Madrid", "first_seen": "2026-12-09T12:02:39.715903+00:00", "id": "boost|2244b95b8dd4", "odds": 3.5, "text": "Atletico Madrid n'encaisse pas de but"}
