@@ -452,3 +452,8 @@
 {"event": "World Tour Finals", "first_seen": "2026-12-11T08:34:04.283061+00:00", "id": "boost|2bec6db263b0", "odds": 4.0, "text": "Alex Lanier et Christo Popov gagnent chacun leur match 2-0 (respectivement contre Lakshya Sen et Alwi Farhan)"}
 {"event": "Moïse Kouame - Rei Sakamoto", "first_seen": "2026-12-11T08:34:04.283061+00:00", "id": "boost|f84bf2fa5a0b", "odds": 2.5, "text": "Moïse Kouamé gagne le premier set et le match"}
 {"event": "Martin Landaluce - Federico Cina", "first_seen": "2026-12-11T08:34:04.283061+00:00", "id": "boost|f9301ea983ac", "odds": 2.9, "text": "Martin Landaluce gagne 3-0"}
+{"event": "Wang Chuqin - Alexis Lebrun", "first_seen": "2026-12-11T09:34:45.935385+00:00", "id": "boost|c0c531c15b4d", "odds": 3.65, "text": "Alexis Lebrun gagne le premier set"}
+{"event": "Auxerre - Toulouse", "first_seen": "2026-12-11T09:34:45.935385+00:00", "id": "boost|919728636b07", "odds": 3.65, "text": "Toulouse gagne le match 1-0, 2-0 ou 3-0"}
+{"event": "Hambourg - Schalke 04", "first_seen": "2026-12-11T09:34:45.935385+00:00", "id": "boost|1b8b1820aa8e", "odds": 2.35, "text": "Hambourg ou Schalke 04 gagne et les deux équipes marquent"}
+{"event": "Udinese - Frosinone", "first_seen": "2026-12-11T09:34:45.935385+00:00", "id": "boost|5e3ddd101c51", "odds": 4.25, "text": "Tomas Bobcek marque au moins un but en 1ère mi-temps"}
+{"event": "EHC RB Munich - Eisbaren Berlin", "first_seen": "2026-12-11T09:34:45.935385+00:00", "id": "boost|313070396494", "odds": 3.65, "text": "EHC RB Munich gagne et plus de 5,5 buts dans le match"}
