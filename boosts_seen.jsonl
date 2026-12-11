@@ -449,3 +449,6 @@
 {"event": "Auxerre vs Toulouse", "first_seen": "2026-12-11T08:03:19.201726+00:00", "id": "boost|d6ee01dfbf8d", "odds": 2.4, "text": "CB - C.Tengstedt ou C.Archer buteur et les deux équipes marquent (remboursé si non titulaires) (2,10 -> 2,40 / Mise max 25 €) Oui"}
 {"event": "A-League", "first_seen": "2026-12-11T08:03:19.201726+00:00", "id": "boost|a009cb229737", "odds": 2.4, "text": "Chaque équipe marque lors des matchs suivants : Adelaide United - Macarthur FC et Perth Glory - Melbourne City"}
 {"event": "Al-Qadsiah - Al-Fateh", "first_seen": "2026-12-11T08:03:19.201726+00:00", "id": "boost|35006a989e1f", "odds": 3.75, "text": "Julián Quiñones marque 2 buts ou plus"}
+{"event": "World Tour Finals", "first_seen": "2026-12-11T08:34:04.283061+00:00", "id": "boost|2bec6db263b0", "odds": 4.0, "text": "Alex Lanier et Christo Popov gagnent chacun leur match 2-0 (respectivement contre Lakshya Sen et Alwi Farhan)"}
+{"event": "Moïse Kouame - Rei Sakamoto", "first_seen": "2026-12-11T08:34:04.283061+00:00", "id": "boost|f84bf2fa5a0b", "odds": 2.5, "text": "Moïse Kouamé gagne le premier set et le match"}
+{"event": "Martin Landaluce - Federico Cina", "first_seen": "2026-12-11T08:34:04.283061+00:00", "id": "boost|f9301ea983ac", "odds": 2.9, "text": "Martin Landaluce gagne 3-0"}
