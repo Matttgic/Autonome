@@ -481,3 +481,5 @@
 {"event": "Malaga - FC Barcelone", "first_seen": "2026-12-12T09:38:49.136437+00:00", "id": "boost|930adb7fb8cb", "odds": 4.0, "text": "FC Barcelone gagne le match 1-0, 2-0 ou 3-0"}
 {"event": "Montpellier vs Bulls", "first_seen": "2026-12-12T10:10:48.663285+00:00", "id": "boost|80f4061061f9", "odds": 2.75, "text": "CB - Montpellier gagne et Lenni Nouchi marque au moins 1 essai (2,30 -> 2,75 / Mise max 25€) Oui"}
 {"event": "M.Landaluce vs R.Sakamoto", "first_seen": "2026-12-12T11:11:14.089215+00:00", "id": "boost|7895913d5f1f", "odds": 2.8, "text": "CB - Exactement 4 sets dans le match ? (2,45 -> 2,80 / Mise max 25 €) Oui"}
+{"event": "Borussia Dortmund - Augsbourg", "first_seen": "2026-12-12T11:41:47.928779+00:00", "id": "boost|6814a5d600f7", "odds": 2.6, "text": "Borussia Dortmund gagne et les deux équipes marquent"}
+{"event": "Liverpool - Leeds", "first_seen": "2026-12-12T11:41:47.928779+00:00", "id": "boost|885aae43dc60", "odds": 3.25, "text": "Liverpool gagne par au moins 2 buts d'écart"}
