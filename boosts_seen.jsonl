@@ -473,3 +473,6 @@
 {"event": "Paris SG vs Paris FC", "first_seen": "2026-12-12T08:06:58.433404+00:00", "id": "boost|e3c4827f6185", "odds": 3.6, "text": "CB - Le duo O.Dembélé+L.Sinayoko marque plus de 1,5 buts (remboursé si non titulaires) (3,10→3,60 / Mise max 25€) Oui"}
 {"event": "Man. City vs Chelsea", "first_seen": "2026-12-12T08:06:58.433404+00:00", "id": "boost|6c8ce4a23dc9", "odds": 2.75, "text": "CB - Erling Haaland buteur, son équipe mène à la mi-temps et gagne le match (remboursé si non titulaire) (2,40→2,75 / Mise max 25€) Oui"}
 {"event": "C.Oliveira vs D.Lopes", "first_seen": "2026-12-12T08:06:58.433404+00:00", "id": "boost|213a6edf316a", "odds": 2.5, "text": "CB - C.Oliveira Gagne par KO/TKO Ou Soumission (2,10 -> 2,50 / Mise max 25 €) Oui"}
+{"event": "Ski Alpin (H) - Val d'Isère - Géant", "first_seen": "2026-12-12T08:36:59.207592+00:00", "id": "boost|b303cfaa0aea", "odds": 2.2, "text": "Léo Anguenot termine dans le Top 10"}
+{"event": "Bundesliga", "first_seen": "2026-12-12T08:36:59.207592+00:00", "id": "boost|b7993183ab83", "odds": 3.5, "text": "Plus de 2,5 buts dans chacun des 4 matchs à 15h30"}
+{"event": "Erzurumspor - Kasimpasa", "first_seen": "2026-12-12T08:36:59.207592+00:00", "id": "boost|e661c6930960", "odds": 5.0, "text": "Adrian Benedyczak buteur et Kasimpasa gagne"}
