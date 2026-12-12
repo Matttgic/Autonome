@@ -476,3 +476,6 @@
 {"event": "Ski Alpin (H) - Val d'Isère - Géant", "first_seen": "2026-12-12T08:36:59.207592+00:00", "id": "boost|b303cfaa0aea", "odds": 2.2, "text": "Léo Anguenot termine dans le Top 10"}
 {"event": "Bundesliga", "first_seen": "2026-12-12T08:36:59.207592+00:00", "id": "boost|b7993183ab83", "odds": 3.5, "text": "Plus de 2,5 buts dans chacun des 4 matchs à 15h30"}
 {"event": "Erzurumspor - Kasimpasa", "first_seen": "2026-12-12T08:36:59.207592+00:00", "id": "boost|e661c6930960", "odds": 5.0, "text": "Adrian Benedyczak buteur et Kasimpasa gagne"}
+{"event": "Biathlon (F) - Annecy - Poursuite 10 km", "first_seen": "2026-12-12T09:38:49.136437+00:00", "id": "boost|71035d707440", "odds": 4.0, "text": "Océane Michelon termine sur le podium"}
+{"event": "Martin Landaluce - Rei Sakamoto", "first_seen": "2026-12-12T09:38:49.136437+00:00", "id": "boost|b3a3fe7a70a2", "odds": 1.9, "text": "Martin Landaluce gagne le premier set et le match"}
+{"event": "Malaga - FC Barcelone", "first_seen": "2026-12-12T09:38:49.136437+00:00", "id": "boost|930adb7fb8cb", "odds": 4.0, "text": "FC Barcelone gagne le match 1-0, 2-0 ou 3-0"}
