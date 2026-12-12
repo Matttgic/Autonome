@@ -486,3 +486,5 @@
 {"event": "Charles Oliveira - Diego Lopes", "first_seen": "2026-12-12T15:18:04.618916+00:00", "id": "boost|2042a162f7d4", "odds": 4.7, "text": "Charles Oliveira gagne par soumission"}
 {"event": "Alex Pereira - Sergey Pavlovich", "first_seen": "2026-12-12T15:18:04.618916+00:00", "id": "boost|35ed048afa58", "odds": 3.5, "text": "Alex Pereira gagne par KO, KO technique ou disqualification"}
 {"event": "Paris SG vs Paris FC", "first_seen": "2026-12-12T15:48:30.235696+00:00", "id": "boost|8f09c2d35abc", "odds": 2.65, "text": "CB - Paris SG gagne et les deux équipes marquent (2,30 -> 2,65 / Mise max 25 €) Oui"}
+{"event": "Ligue 1 McDonald's®", "first_seen": "2026-12-12T16:18:30.315078+00:00", "id": "boost|66979cb3b411", "odds": 4.75, "text": "Chaque équipe marque lors des matchs suivants : Brest - Troyes, Nice - Lens et Le Havre - Le Mans"}
+{"event": "NHL", "first_seen": "2026-12-12T16:18:30.315078+00:00", "id": "boost|9dbc4db18b36", "odds": 4.0, "text": "Minnesota Wild et Tampa Bay Lightning gagnent chacun leur match (respectivement contre Winnipeg Jets et Pittsburgh Penguins) (hors prol. et TAB)"}
