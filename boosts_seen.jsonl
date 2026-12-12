@@ -483,3 +483,5 @@
 {"event": "M.Landaluce vs R.Sakamoto", "first_seen": "2026-12-12T11:11:14.089215+00:00", "id": "boost|7895913d5f1f", "odds": 2.8, "text": "CB - Exactement 4 sets dans le match ? (2,45 -> 2,80 / Mise max 25 €) Oui"}
 {"event": "Borussia Dortmund - Augsbourg", "first_seen": "2026-12-12T11:41:47.928779+00:00", "id": "boost|6814a5d600f7", "odds": 2.6, "text": "Borussia Dortmund gagne et les deux équipes marquent"}
 {"event": "Liverpool - Leeds", "first_seen": "2026-12-12T11:41:47.928779+00:00", "id": "boost|885aae43dc60", "odds": 3.25, "text": "Liverpool gagne par au moins 2 buts d'écart"}
+{"event": "Charles Oliveira - Diego Lopes", "first_seen": "2026-12-12T15:18:04.618916+00:00", "id": "boost|2042a162f7d4", "odds": 4.7, "text": "Charles Oliveira gagne par soumission"}
+{"event": "Alex Pereira - Sergey Pavlovich", "first_seen": "2026-12-12T15:18:04.618916+00:00", "id": "boost|35ed048afa58", "odds": 3.5, "text": "Alex Pereira gagne par KO, KO technique ou disqualification"}
