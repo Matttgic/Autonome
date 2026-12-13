@@ -507,3 +507,5 @@
 {"event": "Arsenal - Bournemouth", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|dd75407dc1dc", "odds": 3.2, "text": "Kai Havertz buteur et Arsenal gagne"}
 {"event": "Rennes - Monaco", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|25713b77f95c", "odds": 4.0, "text": "Esteban Lepaul marque au moins un but en 1ère mi-temps"}
 {"event": "Lorient - Lille", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|cac445766e5d", "odds": 3.85, "text": "Lille gagne le match 1-0, 2-0 ou 3-0"}
+{"event": "Racing 92 - Gloucester", "first_seen": "2026-12-13T15:17:49.280811+00:00", "id": "boost|5f092d91e066", "odds": 2.6, "text": "Racing 92 gagne et plus de 63,5 points dans le match"}
+{"event": "San Francisco 49ers - Los Angeles Rams", "first_seen": "2026-12-13T15:17:49.280811+00:00", "id": "boost|c410dec4d182", "odds": 2.3, "text": "Au moins 6 Touchdowns réalisés au cours du match (prol. inclus)"}
