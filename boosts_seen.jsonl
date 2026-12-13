@@ -496,3 +496,14 @@
 {"event": "Lorient vs Lille", "first_seen": "2026-12-13T09:09:32.419698+00:00", "id": "boost|024fad119b98", "odds": 3.4, "text": "CB - Lille gagne et plus de 1,5 buts dans le match (2,95→3,40 / Mise max 25€) Oui"}
 {"event": "Bordeaux vs Stormers", "first_seen": "2026-12-13T09:09:32.419698+00:00", "id": "boost|2215136731b3", "odds": 2.6, "text": "CB - Bordeaux gagne et Matthieu Jalibert marque au moins 1 essai (2,25 -> 2,60 / Mise max 25€) Oui"}
 {"event": "Rennes vs Monaco", "first_seen": "2026-12-13T09:09:32.419698+00:00", "id": "boost|f71b2a6f6db1", "odds": 2.65, "text": "CB - Esteban Lepaul buteur et les deux équipes marquent (remboursé si non titulaire) (2,30→2,65 / Mise max 25 €) Oui"}
+{"event": "Lyon - Marseille", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|3752031b6243", "odds": 3.65, "text": "Lyon ou Marseille gagne et plus de 3,5 buts dans le match"}
+{"event": "Brooklyn Nets - Boston Celtics", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|eb9a49bcd7b6", "odds": 3.15, "text": "J. Tatum + J. Randle marquent 55 points ou plus"}
+{"event": "NFL", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|fce057a30653", "odds": 3.75, "text": "Denver Broncos et Detroit Lions gagnent chacun par au moins 7 points d'écart (respectivement contre New York Jets et Tennessee Titans)"}
+{"event": "Cincinnati Bengals - Kansas City Chiefs", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|bc76f9740e2b", "odds": 3.1, "text": "Kenneth Walker III et Ja'Marr Chase marquent chacun au moins un touchdown"}
+{"event": "Werder Brême - Bayer Leverkusen", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|100925e9e729", "odds": 3.75, "text": "Niclas Füllkrug et Patrik Schick marquent chacun au moins un but"}
+{"event": "Hoffenheim - Bayern Munich", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|9b36a467d998", "odds": 2.8, "text": "Bayern Munich gagne par au moins 2 buts d'écart"}
+{"event": "Real Madrid - Osasuna", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|9861a00302dd", "odds": 2.4, "text": "Kylian Mbappe marque 2 buts ou plus et son équipe gagne"}
+{"event": "Premier League", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|94bf96c2cbf8", "odds": 2.15, "text": "Plus de 1,5 buts dans chacun des 3 matchs à 15h00"}
+{"event": "Arsenal - Bournemouth", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|dd75407dc1dc", "odds": 3.2, "text": "Kai Havertz buteur et Arsenal gagne"}
+{"event": "Rennes - Monaco", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|25713b77f95c", "odds": 4.0, "text": "Esteban Lepaul marque au moins un but en 1ère mi-temps"}
+{"event": "Lorient - Lille", "first_seen": "2026-12-13T13:46:31.966872+00:00", "id": "boost|cac445766e5d", "odds": 3.85, "text": "Lille gagne le match 1-0, 2-0 ou 3-0"}
