@@ -526,3 +526,4 @@
 {"event": "Sochaux - Montpellier", "first_seen": "2026-12-14T13:16:03.196210+00:00", "id": "boost|6a03505434ee", "odds": 2.85, "text": "Plus de 26.5 tirs dans le match"}
 {"event": "NBA", "first_seen": "2026-12-14T15:19:12.100065+00:00", "id": "boost|da2b5d4155c2", "odds": 5.0, "text": "Plus de 209,5 points lors de chacun des matchs suivants : Charlotte Hornets - Toronto Raptors, Detroit Pistons - Brooklyn Nets et Orlando Magic - Philadelphia 76ers"}
 {"event": "Boston Celtics - Washington Wizards", "first_seen": "2026-12-14T15:19:12.100065+00:00", "id": "boost|1371e406a2f4", "odds": 3.0, "text": "Jayson Tatum marque au moins 30 points et les Boston Celtics gagnent"}
+{"event": "ORL Magic vs PHI 76ers", "first_seen": "2026-12-14T15:49:54.078662+00:00", "id": "boost|abdddd2baaa4", "odds": 2.55, "text": "CB NBA - T.Maxey & J. Embiid marquent 20 Points ou + chacun (2,25 -> 2,55 / Mise max 25 €) Oui"}
