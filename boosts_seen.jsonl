@@ -517,3 +517,8 @@
 {"event": "Guadalajara - Cruz Azul", "first_seen": "2026-12-13T20:57:01.938199+00:00", "id": "boost|3c1a1bf32bac", "odds": 4.0, "text": "Guadalajara ou Cruz Azul gagne et plus de 3,5 buts dans le match (hors prol. et TAB)"}
 {"event": "St. Louis Blues - Tampa Bay Lightning", "first_seen": "2026-12-13T21:58:18.259391+00:00", "id": "boost|740a5e0e2112", "odds": 3.4, "text": "J. Snuggerud + J. Guentzel marquent 2 buts ou plus (hors prol. et TAB)"}
 {"event": "NBA", "first_seen": "2026-12-13T21:58:18.259391+00:00", "id": "boost|dc6e78eb8fe0", "odds": 3.5, "text": "San Antonio Spurs et New Orleans Pelicans gagnent chacun à la mi-temps et à la fin du match (respectivement contre Los Angeles Clippers et Sacramento Kings) (hors prol.)"}
+{"event": "Hull City - Tottenham", "first_seen": "2026-12-14T10:10:05.876134+00:00", "id": "boost|4f6890859a46", "odds": 2.8, "text": "Tottenham gagne à la mi-temps et à la fin du match"}
+{"event": "Serie A", "first_seen": "2026-12-14T10:10:05.876134+00:00", "id": "boost|1c1813f84898", "odds": 3.25, "text": "Les 2 équipes marquent dans chacun des 2 matchs du jour"}
+{"event": "Ottawa Senators - Buffalo Sabres", "first_seen": "2026-12-14T10:10:05.876134+00:00", "id": "boost|2f9261a4d0fa", "odds": 3.2, "text": "Ottawa Senators gagne et plus de 5,5 buts dans le match (hors prol. et TAB)"}
+{"event": "Espanyol Barcelone - Celta Vigo", "first_seen": "2026-12-14T10:10:05.876134+00:00", "id": "boost|1ca17e3df821", "odds": 3.0, "text": "Plus de 1,5 buts lors de la première mi-temps du match"}
+{"event": "Benfica - Braga", "first_seen": "2026-12-14T10:10:05.876134+00:00", "id": "boost|469eaec416d3", "odds": 2.0, "text": "V. Pavlidis marque au moins un but et Benfica gagne le match"}
