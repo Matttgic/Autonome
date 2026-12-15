@@ -541,3 +541,4 @@
 {"event": "Euroligue", "first_seen": "2026-12-15T09:09:02.188087+00:00", "id": "boost|5cf02c853d4e", "odds": 2.65, "text": "ASVEL et Paris Basketball marquent chacun au moins 86 points (respectivement contre Virtus Bologne et Olympiakos)"}
 {"event": "Coupe du Roi", "first_seen": "2026-12-15T10:09:59.167021+00:00", "id": "boost|96dbb1df29e6", "odds": 2.85, "text": "Chaque équipe marque lors des matchs suivants : Antequera CF - Villarreal et FC Cartagena - FC Séville (hors prol. et TAB)"}
 {"event": "Coupe de France", "first_seen": "2026-12-15T10:09:59.167021+00:00", "id": "boost|a1272cdb1149", "odds": 4.0, "text": "Grenoble et Angers gagnent chacun par au moins 2 buts d'écart (respectivement contre Bordeaux et Anglet)"}
+{"event": "Al Ahli - Al-Ettifaq", "first_seen": "2026-12-15T11:12:36.807503+00:00", "id": "boost|fb368e8e0403", "odds": 3.65, "text": "Al Ahli gagne par au moins 3 buts d'écart"}
