@@ -535,3 +535,7 @@
 {"event": "Chicago Bulls - Miami Heat", "first_seen": "2026-12-14T20:59:31.444788+00:00", "id": "boost|5fc4b0dfa516", "odds": 3.5, "text": "Plus de 246 points lors du match"}
 {"event": "Adelaide United - Brisbane Roar", "first_seen": "2026-12-15T05:06:59.786172+00:00", "id": "boost|3725b410883b", "odds": 3.25, "text": "Brisbane Roar marque le 1er but et gagne le match"}
 {"event": "Man. City vs Bradford", "first_seen": "2026-12-15T07:38:29.560809+00:00", "id": "boost|8a5039d24e90", "odds": 2.9, "text": "CB : Man.City gagne sur le score de 2-0, 3-0 ou 4-0 ? (temps règlementaire) (2,50→2,90 / Mise max 25€) Oui"}
+{"event": "Coupe du Roi", "first_seen": "2026-12-15T09:09:02.188087+00:00", "id": "boost|829e5a4806f3", "odds": 2.85, "text": "Chaque équipe marque lors des matchs suivants : CE Europa - Malaga et Zamora CF - Betis Séville (hors prol. et TAB)"}
+{"event": "KHL", "first_seen": "2026-12-15T09:09:02.188087+00:00", "id": "boost|f56cc633ed65", "odds": 5.0, "text": "Plus de 4,5 buts dans chacun des 4 matchs à partir de 17h30"}
+{"event": "Bologne - Palerme", "first_seen": "2026-12-15T09:09:02.188087+00:00", "id": "boost|fbc0870d46a8", "odds": 3.5, "text": "Bologne gagne et les deux équipes marquent (hors prol. et TAB)"}
+{"event": "Euroligue", "first_seen": "2026-12-15T09:09:02.188087+00:00", "id": "boost|5cf02c853d4e", "odds": 2.65, "text": "ASVEL et Paris Basketball marquent chacun au moins 86 points (respectivement contre Virtus Bologne et Olympiakos)"}
