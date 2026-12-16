@@ -553,3 +553,4 @@
 {"event": "NHL", "first_seen": "2026-12-15T17:21:06.135436+00:00", "id": "boost|4584eef2d128", "odds": 2.75, "text": "Plus de 5,5 buts lors de chacun des matchs suivants : Dallas Stars - Washington Capitals et Utah Mammoth - New York Islanders"}
 {"event": "Coupe du Roi", "first_seen": "2026-12-15T22:24:57.142834+00:00", "id": "boost|44d39b7cd8a8", "odds": 4.0, "text": "Plus de 2,5 buts dans chacun des 3 matchs à 19h00 (hors prol. et TAB)"}
 {"event": "J-League", "first_seen": "2026-12-16T03:28:46.518290+00:00", "id": "boost|5c72fb0173c6", "odds": 2.8, "text": "Chaque équipe marque lors des matchs suivants : Gamba Osaka - Kashiwa Reysol et Kashima Antlers - Machida Zelvia"}
+{"event": "Perth Wildcats - Melbourne United", "first_seen": "2026-12-16T04:31:24.615569+00:00", "id": "boost|dd9366d46074", "odds": 2.8, "text": "Melbourne United gagne par au moins 10 points d'écart"}
