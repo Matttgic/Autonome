@@ -566,3 +566,4 @@
 {"event": "Paris SG - Mamelodi Sundowns", "first_seen": "2026-12-16T10:09:24.134472+00:00", "id": "boost|6da5b85d69ae", "odds": 4.5, "text": "Paris SG gagne le match 2-1, 3-1 ou 4-1 (hors prol. et TAB)"}
 {"event": "Liverpool - Bournemouth", "first_seen": "2026-12-16T10:09:24.134472+00:00", "id": "boost|2d2f34d0e99a", "odds": 3.25, "text": "Liverpool gagne et les deux équipes marquent (hors prol. et TAB)"}
 {"event": "Naples - Fiorentina", "first_seen": "2026-12-16T10:09:24.134472+00:00", "id": "boost|7f81521df155", "odds": 4.15, "text": "Plus de 4,5 buts lors du match (hors prol. et TAB)"}
+{"event": "Liiga", "first_seen": "2026-12-16T11:10:16.233435+00:00", "id": "boost|57155683ab3a", "odds": 2.8, "text": "Plus de 4,5 buts lors de chacun des matchs suivants : Jokerit - Rauman Lukko, IFK Helsinki - Pelicans et Vaasan Sport - JYP Jyväskylä (prol. et TAB inclus)"}
