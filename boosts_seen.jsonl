@@ -573,3 +573,5 @@
 {"event": "Memphis Grizzlies - Miami Heat", "first_seen": "2026-12-16T18:19:29.485195+00:00", "id": "boost|b438843beac0", "odds": 3.5, "text": "Giannis Antetokounmpo marque au moins 35 points"}
 {"event": "Minnesota Timberwolves - Los Angeles Lakers", "first_seen": "2026-12-16T18:19:29.485195+00:00", "id": "boost|ef9a4c7d9a47", "odds": 3.25, "text": "A. Reaves + L.M Ball marquent 50 points ou plus"}
 {"event": "Toronto Raptors - San Antonio Spurs", "first_seen": "2026-12-16T18:49:30.721520+00:00", "id": "boost|63b11d3ecdbf", "odds": 2.75, "text": "V. Wembanyama marque au moins 30 points et San Antonio Spurs gagne"}
+{"event": "Philadelphia Flyers - New York Rangers", "first_seen": "2026-12-16T22:53:22.106455+00:00", "id": "boost|1bd51f8536a4", "odds": 5.0, "text": "New York Rangers gagne et plus de 5,5 buts dans le match (hors prol. et TAB)"}
+{"event": "NHL", "first_seen": "2026-12-16T22:53:22.106455+00:00", "id": "boost|49938b180123", "odds": 2.75, "text": "Colorado Avalanche et Anaheim Ducks gagnent chacun leur match (respectivement contre New York Islanders et Vancouver Canucks) (hors prol. et TAB)"}
