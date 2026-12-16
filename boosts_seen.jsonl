@@ -572,3 +572,4 @@
 {"event": "NBA", "first_seen": "2026-12-16T17:18:39.748833+00:00", "id": "boost|e95f5bffdc38", "odds": 3.15, "text": "Boston Celtics, Indiana Pacers et Orlando Magic gagnent chacun leur match (respectivement contre Washington Wizards, Golden State Warriors et Cleveland Cavaliers)"}
 {"event": "Memphis Grizzlies - Miami Heat", "first_seen": "2026-12-16T18:19:29.485195+00:00", "id": "boost|b438843beac0", "odds": 3.5, "text": "Giannis Antetokounmpo marque au moins 35 points"}
 {"event": "Minnesota Timberwolves - Los Angeles Lakers", "first_seen": "2026-12-16T18:19:29.485195+00:00", "id": "boost|ef9a4c7d9a47", "odds": 3.25, "text": "A. Reaves + L.M Ball marquent 50 points ou plus"}
+{"event": "Toronto Raptors - San Antonio Spurs", "first_seen": "2026-12-16T18:49:30.721520+00:00", "id": "boost|63b11d3ecdbf", "odds": 2.75, "text": "V. Wembanyama marque au moins 30 points et San Antonio Spurs gagne"}
