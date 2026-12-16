@@ -567,3 +567,5 @@
 {"event": "Liverpool - Bournemouth", "first_seen": "2026-12-16T10:09:24.134472+00:00", "id": "boost|2d2f34d0e99a", "odds": 3.25, "text": "Liverpool gagne et les deux équipes marquent (hors prol. et TAB)"}
 {"event": "Naples - Fiorentina", "first_seen": "2026-12-16T10:09:24.134472+00:00", "id": "boost|7f81521df155", "odds": 4.15, "text": "Plus de 4,5 buts lors du match (hors prol. et TAB)"}
 {"event": "Liiga", "first_seen": "2026-12-16T11:10:16.233435+00:00", "id": "boost|57155683ab3a", "odds": 2.8, "text": "Plus de 4,5 buts lors de chacun des matchs suivants : Jokerit - Rauman Lukko, IFK Helsinki - Pelicans et Vaasan Sport - JYP Jyväskylä (prol. et TAB inclus)"}
+{"event": "Ligue des Champions (F)", "first_seen": "2026-12-16T16:18:10.674929+00:00", "id": "boost|c1736c1247cb", "odds": 4.0, "text": "Au moins un but marqué en première mi-temps lors de chacun des 9 matchs du jour"}
+{"event": "OL Lyonnes (F) - Häcken (F)", "first_seen": "2026-12-16T16:18:10.674929+00:00", "id": "boost|9eed1d390028", "odds": 3.5, "text": "OL Lyonnes (F) gagne par au moins 6 buts d'écart"}
