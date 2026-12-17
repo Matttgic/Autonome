@@ -583,3 +583,5 @@
 {"event": "Qarabag Agdam - FK Kapaz", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|e970e1145e2a", "odds": 2.6, "text": "Qarabag Agdam gagne le match 1-0, 2-0 ou 3-0"}
 {"event": "Al Riyadh - Al Ittihad", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|67b6efc9f5ac", "odds": 2.85, "text": "Al Ittihad gagne sans concéder de but"}
 {"event": "First Team → Philadelphia 76ers - Dallas Mavericks", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|eec478f88878", "odds": 3.0, "text": "Tyrese Maxey marque au moins 25 points et Philadelphia 76ers gagne le match"}
+{"event": "Real Avila CF - Real Madrid", "first_seen": "2026-12-17T11:40:56.138234+00:00", "id": "boost|105dc4242220", "odds": 3.2, "text": "Brahim Diaz marque au moins un but en 1ère mi-temps"}
+{"event": "Ligue Conférence", "first_seen": "2026-12-17T11:40:56.138234+00:00", "id": "boost|c1890066d47b", "odds": 2.75, "text": "Ajax Amsterdam et Brighton gagnent chacun leur match (respectivement contre Getafe et Panathinaïkos)"}
