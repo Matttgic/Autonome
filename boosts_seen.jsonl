@@ -577,3 +577,9 @@
 {"event": "NHL", "first_seen": "2026-12-16T22:53:22.106455+00:00", "id": "boost|49938b180123", "odds": 2.75, "text": "Colorado Avalanche et Anaheim Ducks gagnent chacun leur match (respectivement contre New York Islanders et Vancouver Canucks) (hors prol. et TAB)"}
 {"event": "Monaco vs Lincoln", "first_seen": "2026-12-17T08:08:25.232112+00:00", "id": "boost|7dc2d3d50713", "odds": 3.45, "text": "CB - Monaco gagne 1-0, 2-0 ou 3-0 (3,00 -> 3,45 / Mise max 25 €) Oui"}
 {"event": "Dax vs Grenoble", "first_seen": "2026-12-17T09:39:16.656849+00:00", "id": "boost|b00ce1fd9104", "odds": 2.5, "text": "CB - Dax gagne et le duo J.Naseara/R.Costa Storti marque au moins 1 essai (2,20 -> 2,50 / Mise max 25€) Oui"}
+{"event": "KHL", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|5e1e20d8bea2", "odds": 3.75, "text": "Novosibirsk et Omsk gagnent chacun leur match (respectivement contre Khabarovsk et SKA St-Pétersbourg) (hors prol. et TAB)"}
+{"event": "Atalanta - Mjallby", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|c8cb56b4a406", "odds": 2.5, "text": "Atalanta gagne et les deux équipes marquent"}
+{"event": "Sabah - Sumgayit", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|03e417f05007", "odds": 2.4, "text": "Sabah gagne et les deux équipes marquent"}
+{"event": "Qarabag Agdam - FK Kapaz", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|e970e1145e2a", "odds": 2.6, "text": "Qarabag Agdam gagne le match 1-0, 2-0 ou 3-0"}
+{"event": "Al Riyadh - Al Ittihad", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|67b6efc9f5ac", "odds": 2.85, "text": "Al Ittihad gagne sans concéder de but"}
+{"event": "First Team → Philadelphia 76ers - Dallas Mavericks", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|eec478f88878", "odds": 3.0, "text": "Tyrese Maxey marque au moins 25 points et Philadelphia 76ers gagne le match"}
