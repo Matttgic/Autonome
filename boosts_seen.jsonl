@@ -585,3 +585,5 @@
 {"event": "First Team → Philadelphia 76ers - Dallas Mavericks", "first_seen": "2026-12-17T10:40:04.461585+00:00", "id": "boost|eec478f88878", "odds": 3.0, "text": "Tyrese Maxey marque au moins 25 points et Philadelphia 76ers gagne le match"}
 {"event": "Real Avila CF - Real Madrid", "first_seen": "2026-12-17T11:40:56.138234+00:00", "id": "boost|105dc4242220", "odds": 3.2, "text": "Brahim Diaz marque au moins un but en 1ère mi-temps"}
 {"event": "Ligue Conférence", "first_seen": "2026-12-17T11:40:56.138234+00:00", "id": "boost|c1890066d47b", "odds": 2.75, "text": "Ajax Amsterdam et Brighton gagnent chacun leur match (respectivement contre Getafe et Panathinaïkos)"}
+{"event": "Indiana Pacers - Portland Trail Blazers", "first_seen": "2026-12-17T13:42:40.693764+00:00", "id": "boost|64af97828e75", "odds": 2.75, "text": "Deni Avdija marque au moins 25 points et les Portland Trail Blazers gagnent"}
+{"event": "Denver Nuggets - Atlanta Hawks", "first_seen": "2026-12-17T13:42:40.693764+00:00", "id": "boost|fe1fa46e2ce3", "odds": 2.65, "text": "Les Denver Nuggets gagnent par au moins 10 points d'écart"}
