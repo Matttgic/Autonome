@@ -590,3 +590,4 @@
 {"event": "Los Angeles Chargers - San Francisco 49ers", "first_seen": "2026-12-17T15:43:45.248708+00:00", "id": "boost|6042ad43d2fd", "odds": 2.85, "text": "San Francisco 49ers gagne et au moins 7 Touchdowns réalisés au cours du match (prol. inclus)"}
 {"event": "NHL", "first_seen": "2026-12-17T15:43:45.248708+00:00", "id": "boost|ca449506b4fa", "odds": 6.0, "text": "Chaque équipe à domicile marque au moins 2,5 buts lors des 5 matchs à 1h00 (hors prol. et TAB)"}
 {"event": "Utah Mammoth - Carolina Hurricanes", "first_seen": "2026-12-17T20:49:23.062144+00:00", "id": "boost|8c5334296506", "odds": 4.0, "text": "A. Svechnikov + S. Aho marquent 2 buts ou plus (hors prol. et TAB)"}
+{"event": "New Zealand Breakers - Tasmania Jackjumpers", "first_seen": "2026-12-18T03:00:17.001508+00:00", "id": "boost|c67767e58e79", "odds": 2.85, "text": "Tasmania Jackjumpers gagne et plus de 178,5 points dans le match"}
