@@ -599,3 +599,4 @@
 {"event": "Coupe de France", "first_seen": "2026-12-18T09:39:52.697127+00:00", "id": "boost|a6f1f36880d8", "odds": 2.75, "text": "Au moins un but marqué en première mi-temps lors de chacun des 3 matchs à 18h00 (hors prol. et TAB)"}
 {"event": "Pro D2", "first_seen": "2026-12-18T09:39:52.697127+00:00", "id": "boost|6c3ddaa8d440", "odds": 2.4, "text": "Chaque équipe à domicile gagne (6 matchs à partir de 19h30)"}
 {"event": "Al Khaleej Club - Diriyah Club", "first_seen": "2026-12-18T10:40:29.123659+00:00", "id": "boost|470c5e218d91", "odds": 4.25, "text": "Joshua King marque au moins un but en 1ère mi-temps"}
+{"event": "Bayern Munich - Werder Brême", "first_seen": "2026-12-18T11:41:54.411380+00:00", "id": "boost|e1e120ea690c", "odds": 5.0, "text": "Michael Olise et Niclas Fullkrug marquent chacun au moins un but"}
