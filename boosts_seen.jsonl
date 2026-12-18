@@ -598,3 +598,4 @@
 {"event": "Frosinone - Lazio Rome", "first_seen": "2026-12-18T09:39:52.697127+00:00", "id": "boost|398ae46a0869", "odds": 2.35, "text": "Lazio Rome marque dans les deux mi-temps"}
 {"event": "Coupe de France", "first_seen": "2026-12-18T09:39:52.697127+00:00", "id": "boost|a6f1f36880d8", "odds": 2.75, "text": "Au moins un but marqué en première mi-temps lors de chacun des 3 matchs à 18h00 (hors prol. et TAB)"}
 {"event": "Pro D2", "first_seen": "2026-12-18T09:39:52.697127+00:00", "id": "boost|6c3ddaa8d440", "odds": 2.4, "text": "Chaque équipe à domicile gagne (6 matchs à partir de 19h30)"}
+{"event": "Al Khaleej Club - Diriyah Club", "first_seen": "2026-12-18T10:40:29.123659+00:00", "id": "boost|470c5e218d91", "odds": 4.25, "text": "Joshua King marque au moins un but en 1ère mi-temps"}
